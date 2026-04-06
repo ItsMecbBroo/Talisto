@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "role": "admin",
+    "name": "Miguel Camacho",
+    "email": "mecb.1102@gmail.com",
+    "password": "lasminas14"
+  },
+  {
+    "id": 2,
+    "role": "comerciante",
+    "name": "Willian's House Market",
+    "email": "willianshousevnzla@gmail.com",
+    "password": "lasminas14"
+  },
+  {
+    "id": 3,
+    "role": "comerciante",
+    "name": "Nawara e' Flow",
+    "email": "oswaldouman@gmail.com",
+    "password": "lasminas100"
+  }
+] 
